@@ -69,6 +69,13 @@ npm init -y
 ```
 
 ## Variables
+Variables son contenedores que generamos en la memoria RAM los cuales nos guardaran una porsion de informacion. Para crear una variable usamos la palabra reservada `let` luego definimos el nombre de la variable `nombreDeLaVairable`. No es necesario que nosotros definamos un valor al momento de crear una variable. Si no sotros no le asignamos ningun valor al impril la variable en cosola lo que vamos a ver es el valor de `undefine`
+```js
+   let nombre = "Hol Mundo";
+```
+Anteriorment en JS se usaba la palabra reservada `var` 
+
+## Reglas para Nombrar Variables.
 
 ## Fuente de Informacion
 * [Tu Primer aplicacion de Nodejs desde Zero](https://www.youtube.com/watch?v=OVESuyVoPkI&t=135s)
